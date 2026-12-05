@@ -45,4 +45,4 @@ If you want to contribute or add new functionality to this component, feel free 
 
 ## License
 
-MIT
+Released under the [GNU Affero General Public License v3.0](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
